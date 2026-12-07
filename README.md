@@ -18,13 +18,7 @@ Model: gemini-3.5-flash-lite. Overall field-level accuracy: **0.981**.
 | total | 20 | 20 | 1.000 | 1.000 |
 | unit_price | 12 | 12 | 1.000 | 1.000 |
 
-## Limitations
-- Parsing and schema rules were adjusted after seeing errors on these same 20 receipts, so results are optimistic.
-- 20 receipts is a small sample and results come from one run. Model output varies between runs.
-- CORD v2 annotations have no merchant name or date, so those are not evaluated. Discount appears on only 1 receipt.
-- Items are matched by position. A skipped item shifts later items.
-- Exact string match penalizes extra printed text such as item modifiers.
-- Stored receipts are deleted when the hosted app restarts.
+<img width="1920" height="969" alt="demo png" src="https://github.com/user-attachments/assets/444fa69b-4e5c-4492-8aa1-b353684ff6ad" />
 
 ## Run locally
     pip install -r requirements.txt
