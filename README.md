@@ -85,4 +85,4 @@ Remaining errors: one item name with extra printed modifier text, one missed sub
 
 ## Tech stack
 
-Python, Google Gen AI SDK, Gemini Flash, Pydantic, SQLite, Pillow, Streamlit, Hugging Face `datasets`. Free tiers only.
+Python, Google Gen AI SDK, Gemini Flash, Pydantic, SQLite, Pillow, Streamlit, Hugging Face `datasets`. 
