@@ -20,9 +20,6 @@ Model: gemini-3.5-flash-lite. Overall field-level accuracy: **0.981**.
 
 <img width="1920" height="969" alt="demo png" src="https://github.com/user-attachments/assets/444fa69b-4e5c-4492-8aa1-b353684ff6ad" />
 
-## Run locally
-    pip install -r requirements.txt
-    export GEMINI_API_KEY=your_key
-    streamlit run app.py
 
-Never commit API keys or receipt images.
+
+
